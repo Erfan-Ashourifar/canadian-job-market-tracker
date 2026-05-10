@@ -67,5 +67,5 @@ python generate_report.py
 ## Built By
 
 Erfan Ashourifar
-Business and Data Analyst transitioning to Data Engineering
+Business and Data Analyst | Python | SQL | Power BI | ETL Pipelines
 https://www.linkedin.com/in/erfan-ashourifar/
