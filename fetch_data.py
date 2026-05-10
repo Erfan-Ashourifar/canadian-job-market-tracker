@@ -11,12 +11,14 @@ print("=" * 50)
 
 # --- SERIES TO FETCH ---
 series_list = {
-    "EPS_UNEMPLOYMENT"        : "unemployment_index",
-    "BOS_LS_ON"               : "labour_shortage_ontario",
-    "BOS_LS_BC"               : "labour_shortage_bc",
-    "BOS_LS_QC"               : "labour_shortage_quebec",
-    "BOS_LS_PR"               : "labour_shortage_prairies",
-    "BOS_LS_AT"               : "labour_shortage_atlantic",
+    "EPS_UNEMPLOYMENT"       : "unemployment_index",
+    "ATOM_V41693242"         : "inflation_rate",
+    "STATIC_ATABLE_V39079"   : "policy_interest_rate",
+    "BOS_LS_ON"              : "labour_shortage_ontario",
+    "BOS_LS_BC"              : "labour_shortage_bc",
+    "BOS_LS_QC"              : "labour_shortage_quebec",
+    "BOS_LS_PR"              : "labour_shortage_prairies",
+    "BOS_LS_AT"              : "labour_shortage_atlantic",
 }
 
 # --- FETCH ALL SERIES ---

@@ -56,6 +56,11 @@ python fetch_data.py
 
 Generate Excel report:
 python generate_report.py
+---
+
+## Dashboard Preview
+
+![Canadian Financial Market Monitor](dashboard.png)
 
 ---
 
